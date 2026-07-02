@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Modèle RF volumineux (39 Mo), régénérable en quelques secondes via
+# `python -m src.baseline_rf` : pas utile de l'alourdir dans git.
+results/rf_model.joblib
